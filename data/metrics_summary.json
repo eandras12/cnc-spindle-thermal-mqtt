@@ -1,0 +1,190 @@
+{
+  "tests": {
+    "T1_normal_emi": {
+      "n_total": 120,
+      "n_normal": 120,
+      "n_anomaly": 0,
+      "n_sensor_fault": 0,
+      "m1_fp": 8,
+      "m1_fpr_pct": 6.67,
+      "m2_fp": 0,
+      "m2_fpr_pct": 0.0,
+      "m1_tp": 0,
+      "m1_tpr_pct": null,
+      "m2_tp": 0,
+      "m2_tpr_pct": null,
+      "m1_fault_as_critical": 0,
+      "m2_fault_detected": 0,
+      "m2_fault_recall_pct": null,
+      "gt_anomaly_start_s": null,
+      "m1_first_alarm_s": null,
+      "m2_first_alarm_s": null,
+      "m1_delay_s": null,
+      "m2_delay_s": null,
+      "latency": {
+        "count": 120,
+        "mean_ms": 0.687,
+        "p50_ms": 0.685,
+        "p95_ms": 0.997,
+        "p99_ms": 1.609,
+        "max_ms": 1.761
+      },
+      "m1_transitions": 16,
+      "m2_transitions": 0
+    },
+    "T2_overheat": {
+      "n_total": 160,
+      "n_normal": 64,
+      "n_anomaly": 96,
+      "n_sensor_fault": 0,
+      "m1_fp": 3,
+      "m1_fpr_pct": 4.69,
+      "m2_fp": 6,
+      "m2_fpr_pct": 9.38,
+      "m1_tp": 88,
+      "m1_tpr_pct": 91.67,
+      "m2_tp": 93,
+      "m2_tpr_pct": 96.88,
+      "m1_fault_as_critical": 0,
+      "m2_fault_detected": 0,
+      "m2_fault_recall_pct": null,
+      "gt_anomaly_start_s": 26.0,
+      "m1_first_alarm_s": 28.5,
+      "m2_first_alarm_s": 27.5,
+      "m1_delay_s": 2.5,
+      "m2_delay_s": 1.5,
+      "latency": {
+        "count": 160,
+        "mean_ms": 0.973,
+        "p50_ms": 0.706,
+        "p95_ms": 2.299,
+        "p99_ms": 3.759,
+        "max_ms": 20.221
+      },
+      "m1_transitions": 12,
+      "m2_transitions": 4
+    },
+    "T3_saturation": {
+      "n_total": 80,
+      "n_normal": 55,
+      "n_anomaly": 0,
+      "n_sensor_fault": 25,
+      "m1_fp": 0,
+      "m1_fpr_pct": 0.0,
+      "m2_fp": 0,
+      "m2_fpr_pct": 0.0,
+      "m1_tp": 0,
+      "m1_tpr_pct": null,
+      "m2_tp": 0,
+      "m2_tpr_pct": null,
+      "m1_fault_as_critical": 25,
+      "m2_fault_detected": 24,
+      "m2_fault_recall_pct": 96.0,
+      "gt_anomaly_start_s": null,
+      "m1_first_alarm_s": null,
+      "m2_first_alarm_s": null,
+      "m1_delay_s": null,
+      "m2_delay_s": null,
+      "latency": {
+        "count": 80,
+        "mean_ms": 0.86,
+        "p50_ms": 0.651,
+        "p95_ms": 1.958,
+        "p99_ms": 5.526,
+        "max_ms": 6.772
+      },
+      "m1_transitions": 2,
+      "m2_transitions": 2,
+      "recovered": true
+    },
+    "T4_latency": {
+      "local_0ms": {
+        "qos0": {
+          "count": 150,
+          "mean_ms": 0.635,
+          "p50_ms": 0.54,
+          "p95_ms": 0.989,
+          "p99_ms": 3.198,
+          "max_ms": 5.041,
+          "sent": 150,
+          "received": 150
+        },
+        "qos1": {
+          "count": 150,
+          "mean_ms": 0.702,
+          "p50_ms": 0.617,
+          "p95_ms": 1.089,
+          "p99_ms": 3.294,
+          "max_ms": 4.002,
+          "sent": 150,
+          "received": 150
+        }
+      },
+      "loaded_20_60ms": {
+        "qos0": {
+          "count": 100,
+          "mean_ms": 46.801,
+          "p50_ms": 49.216,
+          "p95_ms": 61.976,
+          "p99_ms": 63.362,
+          "max_ms": 63.99,
+          "sent": 100,
+          "received": 100
+        },
+        "qos1": {
+          "count": 100,
+          "mean_ms": 45.555,
+          "p50_ms": 47.174,
+          "p95_ms": 63.096,
+          "p99_ms": 64.05,
+          "max_ms": 64.737,
+          "sent": 100,
+          "received": 100
+        }
+      }
+    },
+    "T5_loss_watchdog": {
+      "qos0": {
+        "sent": 120,
+        "received": 103,
+        "lost": 17,
+        "delivery_pct": 85.83,
+        "seq_gaps": 16,
+        "retransmissions": 0,
+        "broker_dropped": 17,
+        "latency": {
+          "count": 103,
+          "mean_ms": 10.047,
+          "p50_ms": 9.904,
+          "p95_ms": 13.184,
+          "p99_ms": 13.398,
+          "max_ms": 13.861
+        }
+      },
+      "qos1": {
+        "sent": 120,
+        "received": 120,
+        "lost": 0,
+        "delivery_pct": 100.0,
+        "seq_gaps": 0,
+        "retransmissions": 23,
+        "broker_dropped": 23,
+        "latency": {
+          "count": 120,
+          "mean_ms": 34.785,
+          "p50_ms": 10.806,
+          "p95_ms": 144.289,
+          "p99_ms": 147.784,
+          "max_ms": 274.351
+        }
+      },
+      "watchdog": {
+        "timeout_s": 2.5,
+        "elapsed_s": 2.661,
+        "state_before": "NORMAL",
+        "triggered": true,
+        "state_after": "SENSOR_FAULT"
+      }
+    }
+  }
+}

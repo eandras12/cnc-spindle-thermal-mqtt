@@ -1,0 +1,32 @@
+{
+  "device_id": "cnc-mill-01",
+  "component": "foorso_csapagy_elol",
+  "sensor_type": "Pt100",
+  "mqtt": {
+    "host": "127.0.0.1",
+    "port": 18830,
+    "topic_temp": "cnc01/spindle/bearing_temp",
+    "topic_status": "cnc01/spindle/status",
+    "topic_alarm": "cnc01/spindle/alarm",
+    "qos": 1
+  },
+  "sensor": {
+    "baseline_c": 55.0,
+    "sigma_c": 0.8,
+    "sampling_hz": 2.0,
+    "min_c": 0.0,
+    "max_c": 120.0
+  },
+  "thresholds": {
+    "static_warn_c": 65.0,
+    "static_crit_c": 75.0,
+    "window_size": 5,
+    "k_warn": 10.0,
+    "k_crit": 20.0,
+    "hysteresis_sigma": 2.0,
+    "sat_low_c": 0.5,
+    "sat_high_c": 119.5,
+    "watchdog_sec": 2.5
+  },
+  "web_port": 8088
+}
